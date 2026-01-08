@@ -188,4 +188,24 @@
                 explicabo ipsa sed blanditiis. Quidem unde necessitatibus facilis, quis commodi. Dignissimos
                 perferendis, nihil labore corrupti autem cumque ipsum vel voluptatum? Nostrum labore, omnis provident
                 ullam repellendus culpa amet rem consequatur animi, necessitatibus porro. In consequatur optio
-                re음
+                recusandae, quisquam accusantium at deserunt voluptatem fugit quibusdam neque libero assumenda
+                consectetur numquam ratione quaerat. Quos omnis neque atque, id perferendis possimus, alias, dignissimos
+                doloribus ducimus similique ratione vitae eos laudantium, tempore cupiditate quod consectetur! Voluptas
+                enim laboriosam nesciunt rem. Recusandae beatae numquam asperiores adipisci neque, vel pariatur suscipit
+                provident, a est magni. Laborum dolore incidunt saepe ipsam? Eveniet doloremque animi maxime aliquid rem
+                fugit dolor dignissimos! Quo, ut quod ab.
+            </main>
+            <aside>
+                AD
+            </aside>
+        </section>
+        <footer>
+            <a href="https://opentutorials.org/course/1">홈페이지</a>
+        </footer>
+    </div>
+</body>
+
+</html>
+```
+
+생활코딩 유튜브를 보고 강습예제로 배치 글씨정렬등을 해봄봄
